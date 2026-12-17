@@ -31,6 +31,7 @@ const projectPreviewImages = {
   stockroom: ['./assets/work-hover/stockroom-preview.png'],
   pulse: ['./assets/work-hover/pulse-preview.png'],
   tally: ['./assets/work-hover/tally-preview.png'],
+  sentinel: ['./assets/work-hover/sentinel-preview.png'],
 };
 
 let activePreviewEntry = null;
